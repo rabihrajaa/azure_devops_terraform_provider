@@ -1,0 +1,19 @@
+
+# Terraform working directory
+**/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform lock file (keep versioned)
+# Do not ignore .terraform.lock.hcl
+
+# Sensitive variable files
+*.auto.tfvars
+*.tfvars
+
+# Debug files
+**/.debug.sh
+**/.debug.pkvars.hcl
+**/.debug.tfvars
